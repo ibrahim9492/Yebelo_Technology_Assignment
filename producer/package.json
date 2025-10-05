@@ -1,0 +1,14 @@
+{
+  "name": "trade-producer",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "CSV to Redpanda producer for trade data",
+  "main": "node_producer.js",
+  "scripts": {
+    "start": "node node_producer.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "csv-parser": "^3.0.0"
+  }
+}
